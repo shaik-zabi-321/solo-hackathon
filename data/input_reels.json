@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reel_1",
+    "title": "When you forget a semicolon in Java 😭",
+    "caption": "500 lines of boilerplate and 1 NullPointerException later... why do we do this to ourselves? #java #programming #devhumor",
+    "category_hint": "java meme"
+  },
+  {
+    "id": "reel_2",
+    "title": "A Day in the Life of a Junior SWE in Bengaluru ☕💻",
+    "caption": "9 AM iced coffee, 10 AM standup with the team, 2 hours fixing a production bug, and lunch with teammates. Real engineering life! #swe #dayinthelife #techcareer",
+    "category_hint": "software engineer lifestyle"
+  },
+  {
+    "id": "reel_3",
+    "title": "Interviewer: Invert a binary tree in O(1) space 🤡",
+    "caption": "Me preparing for LeetCode hard problems vs what I actually do at my job (inspecting JSON payloads). #codinginterview #leetcode #csmajor",
+    "category_hint": "coding interview joke"
+  },
+  {
+    "id": "reel_4",
+    "title": "M3 MacBook Air vs ThinkPad for CS Undergrads in 2026? 💻",
+    "caption": "Breaking down battery life, Docker performance, and terminal workflow for computer science students before buying your next laptop. #techreview #laptops #devsetup",
+    "category_hint": "dev laptop comparison"
+  },
+  {
+    "id": "reel_5",
+    "title": "GTA 6 Water Physics & Ray Tracing Breakdown 🌊🎮",
+    "caption": "Look at how the GPU handles real-time caustics and reflections in open world games. Unreal! #gaming #rtx #techvibes",
+    "category_hint": "gaming graphics"
+  },
+  {
+    "id": "reel_6",
+    "title": "New AI Smart Glasses Hands-On Demo 😎👓",
+    "caption": "Trying out multimodal translation and object recognition on these lightweight frames in public! #gadgets #technews #futuretech",
+    "category_hint": "tech gadget review"
+  },
+  {
+    "id": "reel_7",
+    "title": "Me studying 5 minutes before the semester finals 💀📚",
+    "caption": "Chugging an energy drink at 3 AM while watching an Indian YouTuber explain the entire semester syllabus at 2x speed. #collegelife #studenthumor #exams",
+    "category_hint": "student meme"
+  },
+  {
+    "id": "reel_8",
+    "title": "CSS centering is my personal villain origin story 🎨❌",
+    "caption": "margin: 0 auto didn't work. display: flex didn't work. Now the whole navbar is floating in the ocean. #webdev #frontend #humor",
+    "category_hint": "webdev meme"
+  }
+]

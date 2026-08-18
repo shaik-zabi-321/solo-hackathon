@@ -1,0 +1,100 @@
+[
+  {
+    "id": "rec_1",
+    "title": "Visualizing Graph Traversal: BFS vs DFS with Real Animations",
+    "description": "A clear, intuitive walkthrough showing how Breadth-First and Depth-First search algorithms explore nodes step-by-step with practical maze and network examples.",
+    "category": "DSA",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "rec_2",
+    "title": "How to Break into Software Engineering: What Top Teams Actually Look For",
+    "description": "A senior tech lead breaks down foundational problem-solving skills, project architecture, git hygiene, and interview fundamentals for aspiring engineers.",
+    "category": "Career",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_3",
+    "title": "10 AI Tools That Will Get You Hired Tomorrow Without Coding",
+    "description": "Vague list of 10 generic prompt tools with hype promises to make $10k/month without learning any software engineering or computer science fundamentals.",
+    "category": "AI",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "rec_4",
+    "title": "System Design 101: How WhatsApp Handles 100 Billion Messages Daily",
+    "description": "An architectural deep-dive into message queues, Erlang actor concurrency, connection pooling, and horizontal scaling patterns.",
+    "category": "HLD",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_5",
+    "title": "Understanding the JVM Under the Hood: Memory, Garbage Collection & JIT",
+    "description": "A deep dive into how Java bytecode executes, heap vs stack memory allocation, and garbage collection optimization strategies.",
+    "category": "Java",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_6",
+    "title": "Docker & Containerization Explained with Interactive Diagrams in 60 Seconds",
+    "description": "Understand containerization, Docker images, port mapping, and isolated microservice workflows with clear visual breakdowns.",
+    "category": "Cloud",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "rec_7",
+    "title": "How SQL Injection and JWT Hijacking Work (and How to Prevent Them)",
+    "description": "A practical security walkthrough demonstrating common backend vulnerability attack vectors and secure coding defenses.",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_8",
+    "title": "How to Make $300k as a 19-Year-Old Remote Developer with 0 Experience",
+    "description": "Sensationalized secrets and shortcuts on how to fake your resume and beat screening algorithms to land high-paying US tech jobs overnight.",
+    "category": "Career",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "rec_9",
+    "title": "How Modern CPUs Execute Instructions: Branch Prediction & Cache Lines",
+    "description": "A clear breakdown of L1/L2/L3 caches, pipeline hazard mitigation, and speculative execution in modern processors.",
+    "category": "Hardware",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_10",
+    "title": "Building Retrieval-Augmented Generation (RAG) from Scratch with Embeddings",
+    "description": "A step-by-step technical guide to vector databases, cosine similarity, semantic search chunking, and LLM context synthesis.",
+    "category": "AI",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "rec_11",
+    "title": "Mastering Dynamic Programming: From Recursion to Memoization to Tabulation",
+    "description": "Learn the core patterns behind DP with classic problems like 0/1 Knapsack, State Transitions, and Grid Paths.",
+    "category": "DSA",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "rec_12",
+    "title": "Designing a Real-time Collaborative Document Editor with OT & CRDTs",
+    "description": "Exploring Operational Transformation and Conflict-Free Replicated Data Types for distributed real-time document concurrency.",
+    "category": "HLD",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "rec_13",
+    "title": "Code Review Best Practices: How to Write Maintainable, Clean PRs",
+    "description": "Practical guide to writing readable code, atomic commits, descriptive pull request descriptions, and collaborating with senior engineers.",
+    "category": "Career",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "rec_14",
+    "title": "Git Internals: How Commits, Trees, and Blobs Actually Work on Disk",
+    "description": "Inspect the .git folder to understand SHA-1 object storage, tree pointers, and directed acyclic graphs powering version control.",
+    "category": "Other",
+    "difficulty": "Intermediate"
+  }
+]
